@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Versioning"
+  short_description: "General release, version bump, and changelog workflow."
+  default_prompt: "Use $release-versioning to prepare a new release for this project."
