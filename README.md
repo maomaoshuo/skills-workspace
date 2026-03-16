@@ -1,10 +1,10 @@
 # Unipay Skills Workspace
 
-This is a public repository for developing and maintaining the `unipay` Codex skill.
+This is a public repository for developing and maintaining the `unipay-transfer` Codex skill.
 
 The workspace currently also contains a few related local skills used for reference and iteration during development:
 
-- `unipay`
+- `unipay-transfer`
 - `weather`
 - `release-versioning`
 
@@ -13,7 +13,7 @@ The workspace currently also contains a few related local skills used for refere
 ```text
 skills/
   weather/
-  unipay/
+  unipay-transfer/
   release-versioning/
 ```
 
@@ -21,7 +21,7 @@ Each skill lives in its own folder and keeps the files needed by the skill itsel
 
 ## Primary Skill
 
-### `unipay`
+### `unipay-transfer`
 Use Unipay `PermissionDirectPay` to send supported testnet tokens.
 
 ## Supporting Local Skills
@@ -39,8 +39,6 @@ Install it with:
 ```bash
 npx skills add https://github.com/maomaoshuo/skills-workspace
 ```
-
-To install the `unipay` skill from this workspace after adding the repo, use the corresponding skill path or selection flow supported by your `skills` CLI setup.
 
 ## Privacy
 

@@ -1,9 +1,9 @@
 ---
-name: unipay
+name: unipay-transfer
 description: 通过 Unipay 的 PermissionDirectPay API 给指定收款人支付虚拟货币（测试服）。
 ---
 
-# Unipay Skill
+# Unipay Transfer Skill
 
 ## Quick Reference
 
@@ -76,6 +76,6 @@ description: 通过 Unipay 的 PermissionDirectPay API 给指定收款人支付�
 ## Examples
 
 - `给 @easy0x 转 100000（USDT）`
-- `unipay 转账给 SPrinG_Unipay 250000`
+- `unipay-transfer SPrinG_Unipay 250000`
 - `用 USDC 给 @alice 打 50000`
 - `帮我设置 unipay id，然后给 @bob 转 100000`
