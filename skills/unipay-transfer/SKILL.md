@@ -20,7 +20,7 @@ description: 通过 Unipay 的 PermissionDirectPay API 给指定收款人支付�
 - **mint**: 代币地址。举例 Solana devnet 的 USDT mint `FEyXBoeESv4KAERKj5oDFxjgfj37jbsYeTuBibBLqQXs`。
 - **permissionTicket tokenAddress**: `GET /permissionTicket/{x-permi-id}` 返回的 `allowedTokens[].tokenAddress` 就是转账时要传的 `mint`。
 - **payees**: 收款列表，元素结构：`{ reciveAccount, amount }`。
-- **amount**: 最小单位整数（例如 6 位小数代币中，`100000` = `0.1`）。
+- **amount**: `string` 最小单位整数（例如 6 位小数代币中，`100000` = `0.1`）。
 
 ## API Key Storage
 
