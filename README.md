@@ -1,10 +1,11 @@
 # Unipay Skills Workspace
 
-This is a public repository for developing and maintaining the `unipay-transfer` Codex skill.
+This is a public repository for developing and maintaining Codex skills around Unipay workflows and related local tooling.
 
-The workspace currently also contains a few related local skills used for reference and iteration during development:
+The workspace currently contains these skills:
 
 - `unipay-transfer`
+- `unipay-shopping`
 - `weather`
 - `release-versioning`
 
@@ -13,6 +14,7 @@ The workspace currently also contains a few related local skills used for refere
 ```text
 skills/
   weather/
+  unipay-shopping/
   unipay-transfer/
   release-versioning/
 ```
@@ -23,6 +25,9 @@ Each skill lives in its own folder and keeps the files needed by the skill itsel
 
 ### `unipay-transfer`
 Use Unipay `PermissionDirectPay` to send supported testnet tokens.
+
+### `unipay-shopping`
+Use Unipay Shopping APIs to search products, inspect product details, create orders, and query purchase status.
 
 ## Supporting Local Skills
 
